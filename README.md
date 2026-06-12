@@ -1,6 +1,6 @@
 # Calculadora Python
 
-Uma calculadora simples feita em Python com as operações basicas.
+Uma calculadora simples feita em Python com as operações básicas.
 
 ## Funcionalidades
 
@@ -24,7 +24,7 @@ Digite o segundo numero: 5
 Resultado: 15
 ```
 
-## Requistos
+## Requisitos
 
 - Python 3.8 ou superior
 ```
